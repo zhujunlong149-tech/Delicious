@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f5f1">
+  <title>今天吃什么</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="pages.css">
+  <link rel="stylesheet" href="planner.css">
+  <script src="kitchen.js" defer></script>
+  <script src="planner.js" defer></script>
+  <script src="dish-photos.js" defer></script><script src="forum.js" defer></script><script src="pages.js" defer></script>
+  <link rel="stylesheet" href="ui.css"><link rel="stylesheet" href="forum.css"></head>
+<body>
+<div class="siteBar">
+    <button id="brand"><svg viewBox="0 0 46 44" aria-hidden="true"><path d="M13 17C7 8 21 8 20 15c2-12 17-12 16 2" fill="none" stroke="#fb782c" stroke-width="4" stroke-linecap="round"/><path d="M34 12 43 2" stroke="#673718" stroke-width="3.6" stroke-linecap="round"/><path fill="#fa681b" d="M3 19h40q-2 16-15 18v3H17v-3Q5 34 3 19"/><path d="M15 25v2m15-2v2m-10 2q3 4 6 0" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round"/></svg>今天吃什么</button>
+    <nav aria-label="主导航">
+      <button aria-current="page"><i data-icon="home"></i>整饭</button>
+      <button><i data-icon="list"></i>菜品</button>
+      <button id="community"><i data-icon="community"></i>饭友圈</button>
+      <button><i data-icon="calendar"></i>食记</button>
+      <button><i data-icon="person"></i>我的</button>
+    </nav>
+    <div class="accountArea"><button id="todayLabel"></button><button id="account" aria-label="个人中心">饭</button></div>
+  </div>
+  <main>
+    <section class="welcome">
+      <h1>今天吃什么<span>？</span></h1>
+      <p>选好人数和口味，配一桌喜欢的家常菜。</p>
+    </section>
+    <section class="panel" aria-label="用餐偏好">
+      <header><i data-icon="users"></i><h2>几个人吃</h2><small>选好人数，一键配菜</small></header>
+      <div class="people" role="group" aria-label="用餐人数">
+        <button>1人食</button><button>2 人</button><button>3 人</button><button>4 人</button><button>5 人</button>
+        <label><span id="more">更多</span><select aria-label="更多人数" id="extra"></select></label>
+      </div>
+      <div class="sub"><h3>想吃啥风格</h3><small id="ratio" aria-live="polite"></small></div>
+      <div class="tastes" role="group" aria-label="口味">
+        <button><i data-icon="dice"></i>随机美味</button>
+        <button><i data-icon="chili"></i>香辣过瘾</button>
+        <button><i data-icon="leaf"></i>清淡少油</button>
+        <button><i data-icon="rice"></i>鲜香下饭</button>
+        <button><i data-icon="lemon"></i>酸甜开胃</button>
+        <button><i data-icon="meat"></i>重口解馋</button>
+      </div>
+      <button class="line" id="settings"><i data-icon="sliders"></i><b>搭配设置</b><small id="summary"></small><strong>调整</strong></button>
+      <button class="line" id="region"><i data-icon="leaf"></i><b>地区</b><small id="area"></small><strong>切换</strong></button>
+      <button class="primary" id="generate">整一桌</button>
+    </section>
+    <aside class="side"><header><h2>厨房工具</h2></header><section class="tools" aria-label="厨房工具">
+      <button><i data-icon="fridge"></i>冰箱配菜<small>暂无食材</small></button>
+      <button><i data-icon="book"></i>我的菜谱<small>记录家里的拿手菜</small></button>
+      <button><i data-icon="calendar"></i>多日计划<small>2–7天安排</small></button>
+      <button><i data-icon="bike"></i>随机外卖<small>帮你选一餐</small></button>
+    </section>
+    <button class="pot" id="pot"><i data-icon="pot"></i>今晚吃火锅<small id="potCount"></small></button>
+      <section class="ideas"><header><h2>今日灵感</h2><button id="shuffle">换一批</button></header><div id="picks"></div></section>
+    </aside>
+  </main>
+  <div id="pages" hidden></div>
+
+  <section id="plan" hidden></section>
+  <dialog aria-labelledby="dialogTitle">
+    <form method="dialog">
+      <header><h2 id="dialogTitle"></h2><button type="button" value="cancel" aria-label="关闭">×</button></header>
+      <div id="content"></div>
+      <button class="primary" value="ok">确定</button>
+    </form>
+  </dialog>
+  <dialog id="editor"></dialog></body>
+</html>
+
+
+
+
+
+
