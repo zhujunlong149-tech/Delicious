@@ -1,0 +1,1496 @@
+[
+  {
+    "dish": {
+      "id": "d0",
+      "name": "糖醋排骨",
+      "ingredients": "猪肉 排骨 醋 白糖 酱油 姜 葱 芝麻",
+      "category": "家常综合",
+      "taste": "酸甜下饭",
+      "minutes": 45,
+      "kcal": 471,
+      "likes": 86
+    },
+    "recipe": {
+      "name": "糖醋排骨",
+      "kind": "热菜",
+      "minutes": 45,
+      "ingredients": {
+        "排骨": 400,
+        "醋": 25,
+        "白糖": 20,
+        "酱油": 15,
+        "姜": 10,
+        "葱": 10,
+        "芝麻": 3
+      },
+      "steps": [
+        "排骨焯水，冲净浮沫。",
+        "放葱姜、酱油、糖和水，焖至排骨熟软。",
+        "加醋收汁，撒芝麻。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/7/3/0/260x220_7362f945ee3bd012117a0af4ea60b280.jpg",
+      "url": "https://m.douguo.com/cookbook/3357378.html",
+      "title": "糖醋排骨",
+      "author": "沙小囡"
+    }
+  },
+  {
+    "dish": {
+      "id": "d1",
+      "name": "可乐鸡翅",
+      "ingredients": "鸡肉 鸡翅 可乐 酱油 姜 葱",
+      "category": "家常综合",
+      "taste": "咸甜下饭",
+      "minutes": 20,
+      "kcal": 235,
+      "likes": 72
+    },
+    "recipe": {
+      "name": "可乐鸡翅",
+      "kind": "热菜",
+      "minutes": 25,
+      "ingredients": {
+        "鸡翅": 400,
+        "可乐": 300,
+        "酱油": 15,
+        "姜": 10,
+        "葱": 5
+      },
+      "steps": [
+        "鸡翅划口，焯水后沥干。",
+        "煎至两面微黄，加姜、葱、酱油和可乐。",
+        "焖至鸡翅熟透后收汁。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/8/8/0/260x220_88abe3bcf16331749877132629ad3970.jpg",
+      "url": "https://m.douguo.com/cookbook/1181198.html",
+      "title": "可乐鸡翅",
+      "author": "乐悠厨房"
+    }
+  },
+  {
+    "dish": {
+      "id": "d2",
+      "name": "鱼香肉丝",
+      "ingredients": "猪肉 木耳 胡萝卜 辣椒 大蒜 醋 白糖 酱油",
+      "category": "川菜",
+      "taste": "香辣下饭",
+      "minutes": 20,
+      "kcal": 497,
+      "likes": 95
+    },
+    "recipe": {
+      "name": "鱼香肉丝",
+      "kind": "热菜",
+      "minutes": 20,
+      "ingredients": {
+        "猪肉": 180,
+        "木耳": 50,
+        "胡萝卜": 80,
+        "辣椒": 15,
+        "大蒜": 10,
+        "醋": 12,
+        "白糖": 10,
+        "酱油": 12,
+        "菜籽油": 15
+      },
+      "steps": [
+        "肉、胡萝卜、泡好的木耳切丝，糖醋酱油调汁。",
+        "热油炒熟肉丝，下蒜和辣椒炒香。",
+        "放入蔬菜炒熟，倒入调味汁翻匀。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/f/0/8/260x220_f0c3a7d637a8e23fb851c41a22f7aaa8.jpg",
+      "url": "https://m.douguo.com/cookbook/3323305.html",
+      "title": "鱼香肉丝",
+      "author": "SHINE岳食间"
+    }
+  },
+  {
+    "dish": {
+      "id": "d3",
+      "name": "红烧肉",
+      "ingredients": "五花肉 猪肉 冰糖 酱油 姜 葱 八角",
+      "category": "家常综合",
+      "taste": "浓香下饭",
+      "minutes": 60,
+      "kcal": 725,
+      "likes": 64
+    },
+    "recipe": {
+      "name": "红烧肉",
+      "kind": "热菜",
+      "minutes": 60,
+      "ingredients": {
+        "五花肉": 400,
+        "冰糖": 20,
+        "酱油": 25,
+        "姜": 15,
+        "葱": 10,
+        "八角": 2
+      },
+      "steps": [
+        "五花肉切块焯水。",
+        "煸至微黄，加入冰糖、酱油、葱姜和八角。",
+        "添热水没过肉块，小火炖至熟软，大火收汁。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/4/6/5/260x220_46f5ffb3777b7659bb35da6ddab19e05.jpg",
+      "url": "https://m.douguo.com/cookbook/2203740.html",
+      "title": "正宗毛氏红烧肉",
+      "author": "豆果传奇mini"
+    }
+  },
+  {
+    "dish": {
+      "id": "d4",
+      "name": "青椒肉丝",
+      "ingredients": "青椒 辣椒 猪肉 大蒜 酱油",
+      "category": "家常综合",
+      "taste": "鲜香下饭",
+      "minutes": 12,
+      "kcal": 284,
+      "likes": 52
+    },
+    "recipe": {
+      "name": "青椒肉丝",
+      "kind": "热菜",
+      "minutes": 12,
+      "ingredients": {
+        "青椒": 150,
+        "猪肉": 200,
+        "大蒜": 10,
+        "酱油": 12,
+        "菜籽油": 12
+      },
+      "steps": [
+        "青椒和猪肉分别切丝。",
+        "热油下肉丝炒熟，放入蒜末。",
+        "加入青椒丝和酱油，大火炒匀至断生。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/b/2/a/260x220_1789545998601.jpg",
+      "url": "https://m.douguo.com/cookbook/3357561.html",
+      "title": "青椒肉丝",
+      "author": "不想做厨子的日语老师不是好男人"
+    }
+  },
+  {
+    "dish": {
+      "id": "d5",
+      "name": "白切鸡",
+      "ingredients": "鸡肉 姜 葱 盐 香油",
+      "category": "粤菜",
+      "taste": "清淡",
+      "minutes": 40,
+      "kcal": null,
+      "likes": 45
+    },
+    "recipe": {
+      "name": "白切鸡",
+      "kind": "热菜",
+      "minutes": 40,
+      "ingredients": {
+        "鸡肉": 500,
+        "姜": 15,
+        "葱": 15,
+        "盐": 3,
+        "香油": 10
+      },
+      "steps": [
+        "水中放姜片和葱段煮开。",
+        "放鸡肉，小火煮至完全熟透后捞出切块。",
+        "姜葱切末，加盐和香油调成蘸料。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/b/9/4/260x220_b91c61ed77b20740e8dc79b32e2d5014.jpg",
+      "url": "https://m.douguo.com/cookbook/2995909.html",
+      "title": "白切鸡",
+      "author": "清幽梅花2"
+    }
+  },
+  {
+    "dish": {
+      "id": "d6",
+      "name": "剁椒鱼头",
+      "ingredients": "鱼头 辣椒 大蒜 姜 葱",
+      "category": "湘菜",
+      "taste": "香辣",
+      "minutes": 30,
+      "kcal": null,
+      "likes": 48
+    },
+    "recipe": {
+      "name": "剁椒鱼头",
+      "kind": "热菜",
+      "minutes": 30,
+      "ingredients": {
+        "鱼头": 500,
+        "辣椒": 50,
+        "大蒜": 15,
+        "姜": 10,
+        "葱": 10,
+        "盐": 3
+      },
+      "steps": [
+        "鱼头处理干净，铺在姜片上。",
+        "辣椒剁碎，与盐和蒜末混合铺在鱼头上。",
+        "水开后蒸至熟透，撒葱花。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/7/6/a/260x220_76255a29b90ab90adf47ccf9d708f5da.jpg",
+      "url": "https://m.douguo.com/cookbook/1725785.html",
+      "title": "剁椒鱼头",
+      "author": "爱生活的馋猫"
+    }
+  },
+  {
+    "dish": {
+      "id": "d7",
+      "name": "地三鲜",
+      "ingredients": "茄子 青椒 辣椒 土豆 大蒜 酱油",
+      "category": "东北菜",
+      "taste": "鲜香",
+      "minutes": 25,
+      "kcal": null,
+      "likes": 34
+    },
+    "recipe": {
+      "name": "地三鲜",
+      "kind": "热菜",
+      "minutes": 25,
+      "ingredients": {
+        "茄子": 150,
+        "青椒": 80,
+        "土豆": 150,
+        "大蒜": 10,
+        "酱油": 15,
+        "菜籽油": 25
+      },
+      "steps": [
+        "蔬菜分别切块，蒜切末。",
+        "用油分别煎熟土豆与茄子。",
+        "加蒜末、青椒和酱油，炒至青椒断生。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/6/4/d/260x220_645c1487abf54cf930e21473cfa7118d.jpg",
+      "url": "https://m.douguo.com/cookbook/1346491.html",
+      "title": "地三鲜",
+      "author": "爱吃的董小姐z"
+    }
+  },
+  {
+    "dish": {
+      "id": "d8",
+      "name": "麻婆豆腐",
+      "ingredients": "豆腐 牛肉末 豆瓣酱 辣椒 花椒 大蒜 葱 菜籽油",
+      "category": "川菜",
+      "taste": "香辣",
+      "minutes": 20,
+      "kcal": null,
+      "likes": 12
+    },
+    "recipe": {
+      "name": "麻婆豆腐",
+      "kind": "热菜",
+      "minutes": 20,
+      "ingredients": {
+        "豆腐": 300,
+        "牛肉末": 80,
+        "豆瓣酱": 15,
+        "辣椒": 5,
+        "花椒": 2,
+        "大蒜": 10,
+        "葱": 5,
+        "菜籽油": 15
+      },
+      "steps": [
+        "豆腐切块，焯水沥干。",
+        "热油炒熟牛肉末，放蒜末、豆瓣酱和辣椒炒香。",
+        "加少量水，放入豆腐焖煮至入味，撒花椒粉和葱花。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/4/3/c/260x220_432c77d1cce8732296c5856ad211906c.jpg",
+      "url": "https://m.douguo.com/cookbook/3329630.html",
+      "title": "麻婆豆腐",
+      "author": "NANA的美食工坊"
+    }
+  },
+  {
+    "dish": {
+      "id": "d9",
+      "name": "辣椒炒肉",
+      "ingredients": "辣椒 猪肉 大蒜 酱油 菜籽油",
+      "category": "家常综合",
+      "taste": "香辣",
+      "minutes": 20,
+      "kcal": null,
+      "likes": 13
+    },
+    "recipe": {
+      "name": "辣椒炒肉",
+      "kind": "热菜",
+      "minutes": 15,
+      "ingredients": {
+        "辣椒": 150,
+        "猪肉": 200,
+        "大蒜": 10,
+        "酱油": 12,
+        "菜籽油": 12
+      },
+      "steps": [
+        "猪肉切薄片，用酱油拌匀。",
+        "辣椒切段，干煸至表皮微皱后盛出。",
+        "锅中加油，炒熟肉片，放蒜末和辣椒炒匀。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/6/c/9/260x220_6c8b29f23b508414f80ca4c792b11619.jpg",
+      "url": "https://m.douguo.com/cookbook/3360498.html",
+      "title": "辣椒炒肉",
+      "author": "昊天兄私房菜"
+    }
+  },
+  {
+    "dish": {
+      "id": "d10",
+      "name": "蒜蓉西兰花",
+      "ingredients": "西兰花 大蒜 盐 菜籽油",
+      "category": "家常综合",
+      "taste": "清淡",
+      "minutes": 20,
+      "kcal": null,
+      "likes": 14
+    },
+    "recipe": {
+      "name": "蒜蓉西兰花",
+      "kind": "热菜",
+      "minutes": 12,
+      "ingredients": {
+        "西兰花": 300,
+        "大蒜": 15,
+        "盐": 2,
+        "菜籽油": 10
+      },
+      "steps": [
+        "西兰花切小朵洗净，蒜切末。",
+        "西兰花焯水至断生。",
+        "油热后炒香蒜末，倒入西兰花炒熟，加盐拌匀。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/e/e/d/260x220_eef461756fc81611ef2f4e5896626b2d.jpg",
+      "url": "https://m.douguo.com/cookbook/2445211.html",
+      "title": "蒜蓉西兰花",
+      "author": "罗罗小食"
+    }
+  },
+  {
+    "dish": {
+      "id": "d11",
+      "name": "清蒸鲈鱼",
+      "ingredients": "鲈鱼 葱 姜 酱油",
+      "category": "粤菜",
+      "taste": "清淡",
+      "minutes": 20,
+      "kcal": null,
+      "likes": 15
+    },
+    "recipe": {
+      "name": "清蒸鲈鱼",
+      "kind": "热菜",
+      "minutes": 22,
+      "ingredients": {
+        "鲈鱼": 500,
+        "葱": 15,
+        "姜": 10,
+        "酱油": 15
+      },
+      "steps": [
+        "处理好鲈鱼，在鱼身划口，铺上姜片。",
+        "水开后上锅蒸至中心熟透。",
+        "倒去盘中汁水，放葱丝，淋酱油。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/6/c/f/260x220_6cdb2da722ceaeb7e12396ebca67c53f.jpg",
+      "url": "https://m.douguo.com/cookbook/3358551.html",
+      "title": "清蒸鲈鱼",
+      "author": "Miranda900"
+    }
+  },
+  {
+    "dish": {
+      "id": "d12",
+      "name": "番茄炒蛋",
+      "ingredients": "番茄 鸡蛋 盐 菜籽油",
+      "category": "家常综合",
+      "taste": "清淡",
+      "minutes": 20,
+      "kcal": null,
+      "likes": 16
+    },
+    "recipe": {
+      "name": "番茄炒蛋",
+      "kind": "热菜",
+      "minutes": 12,
+      "ingredients": {
+        "番茄": 300,
+        "鸡蛋": 3,
+        "盐": 2,
+        "菜籽油": 15
+      },
+      "steps": [
+        "番茄切块，鸡蛋打散。",
+        "热油炒蛋至凝固，盛出备用。",
+        "番茄炒至出汁，倒回鸡蛋炒熟，加盐调味。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/a/4/e/260x220_a4a042abb0f503855afeba51d6a1cafe.jpg",
+      "url": "https://m.douguo.com/cookbook/3327978.html",
+      "title": "番茄炒蛋",
+      "author": "zz啵一个"
+    }
+  },
+  {
+    "dish": {
+      "id": "d13",
+      "name": "香菇油菜",
+      "ingredients": "香菇 油菜 盐 菜籽油",
+      "category": "家常综合",
+      "taste": "清淡",
+      "minutes": 20,
+      "kcal": null,
+      "likes": 17
+    },
+    "recipe": {
+      "name": "香菇油菜",
+      "kind": "热菜",
+      "minutes": 15,
+      "ingredients": {
+        "香菇": 100,
+        "油菜": 250,
+        "盐": 2,
+        "菜籽油": 10
+      },
+      "steps": [
+        "香菇洗净切片，油菜分成小棵。",
+        "热油下香菇翻炒，加少量水焖熟。",
+        "放油菜炒至断生，加盐即可。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/3/2/d/260x220_327a14239025259b1ca062f0f91362fd.jpg",
+      "url": "https://m.douguo.com/cookbook/2470645.html",
+      "title": "香菇油菜",
+      "author": "齐拉拉是喵"
+    }
+  },
+  {
+    "dish": {
+      "id": "d14",
+      "name": "糖醋里脊",
+      "ingredients": "猪肉 鸡蛋 面粉 番茄酱 醋 白糖 菜籽油",
+      "category": "家常综合",
+      "taste": "酸甜",
+      "minutes": 20,
+      "kcal": null,
+      "likes": 18
+    },
+    "recipe": {
+      "name": "糖醋里脊",
+      "kind": "热菜",
+      "minutes": 30,
+      "ingredients": {
+        "猪肉": 250,
+        "鸡蛋": 1,
+        "面粉": 40,
+        "番茄酱": 30,
+        "醋": 10,
+        "白糖": 10,
+        "菜籽油": 40
+      },
+      "steps": [
+        "里脊切条，拌入蛋液和面粉。",
+        "分批煎至熟透、外皮金黄，盛出。",
+        "番茄酱、醋、糖和少量水熬成汁，裹匀肉条。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/e/f/0/260x220_ef96d7a598b555bbe7e2f4ba5519c0a0.jpg",
+      "url": "https://m.douguo.com/cookbook/3332249.html",
+      "title": "糖醋里脊",
+      "author": "固执的山茶油很奇怪"
+    }
+  },
+  {
+    "dish": {
+      "id": "d15",
+      "name": "菠萝鸡丁",
+      "ingredients": "菠萝 鸡肉 淀粉 盐 菜籽油",
+      "category": "家常综合",
+      "taste": "清淡",
+      "minutes": 20,
+      "kcal": null,
+      "likes": 19
+    },
+    "recipe": {
+      "name": "菠萝鸡丁",
+      "kind": "热菜",
+      "minutes": 20,
+      "ingredients": {
+        "菠萝": 150,
+        "鸡肉": 250,
+        "淀粉": 10,
+        "盐": 2,
+        "菜籽油": 15
+      },
+      "steps": [
+        "菠萝与鸡肉分别切丁，鸡肉加盐和淀粉拌匀。",
+        "热油下鸡丁，翻炒至完全熟透。",
+        "放菠萝丁，快速翻炒收汁。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/b/a/0/260x220_ba8ac495140ae73ffac8d5aefb9b9220.jpg",
+      "url": "https://m.douguo.com/cookbook/2442387.html",
+      "title": "菠萝鸡丁",
+      "author": "谢老师0330"
+    }
+  },
+  {
+    "dish": {
+      "id": "d16",
+      "name": "回锅肉",
+      "ingredients": "猪肉 豆瓣酱 辣椒 蒜苗 姜 菜籽油",
+      "category": "川菜",
+      "taste": "香辣",
+      "minutes": 20,
+      "kcal": null,
+      "likes": 20
+    },
+    "recipe": {
+      "name": "回锅肉",
+      "kind": "热菜",
+      "minutes": 40,
+      "ingredients": {
+        "猪肉": 300,
+        "豆瓣酱": 15,
+        "辣椒": 40,
+        "蒜苗": 80,
+        "姜": 10,
+        "菜籽油": 5
+      },
+      "steps": [
+        "五花肉和姜片入锅加水煮熟，放凉切薄片。",
+        "少油煸炒肉片至卷边。",
+        "加入豆瓣酱和辣椒炒香，最后放蒜苗炒熟。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/6/a/3/260x220_6aa2ba470e00662a3bf8db8aaec8dc53.jpg",
+      "url": "https://m.douguo.com/cookbook/1476645.html",
+      "title": "回锅肉",
+      "author": "平淡一生yan"
+    }
+  },
+  {
+    "dish": {
+      "id": "d17",
+      "name": "干锅花菜",
+      "ingredients": "花菜 猪肉 辣椒 大蒜 菜籽油",
+      "category": "家常综合",
+      "taste": "香辣",
+      "minutes": 20,
+      "kcal": null,
+      "likes": 21
+    },
+    "recipe": {
+      "name": "干锅花菜",
+      "kind": "热菜",
+      "minutes": 20,
+      "ingredients": {
+        "花菜": 300,
+        "猪肉": 100,
+        "辣椒": 20,
+        "大蒜": 10,
+        "菜籽油": 10
+      },
+      "steps": [
+        "花菜切小朵焯水，猪肉切片。",
+        "加油炒熟肉片，放辣椒和蒜片。",
+        "倒入花菜翻炒至熟，收干水分。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/6/2/9/260x220_626f1bca2ac9fd131bcca5337ffba589.jpg",
+      "url": "https://m.douguo.com/cookbook/3326847.html",
+      "title": "香辣干锅花菜",
+      "author": "月月的妈5"
+    }
+  },
+  {
+    "dish": {
+      "id": "d18",
+      "name": "清蒸南瓜",
+      "ingredients": "南瓜",
+      "category": "家常综合",
+      "taste": "清淡",
+      "minutes": 20,
+      "kcal": null,
+      "likes": 22
+    },
+    "recipe": {
+      "name": "清蒸南瓜",
+      "kind": "热菜",
+      "minutes": 20,
+      "ingredients": {
+        "南瓜": 350
+      },
+      "steps": [
+        "南瓜去皮去瓤，切厚片。",
+        "平铺盘中，水开后放入蒸锅。",
+        "蒸至筷子可轻松穿透后取出。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/7/e/3/260x220_7e1031d249944e9be4b77c9899b24b83.jpg",
+      "url": "https://m.douguo.com/cookbook/2310830.html",
+      "title": "清蒸南瓜",
+      "author": "iamyiiamyi"
+    }
+  },
+  {
+    "dish": {
+      "id": "d19",
+      "name": "葱烧豆腐",
+      "ingredients": "葱 豆腐 酱油 菜籽油",
+      "category": "家常综合",
+      "taste": "清淡",
+      "minutes": 20,
+      "kcal": null,
+      "likes": 23
+    },
+    "recipe": {
+      "name": "葱烧豆腐",
+      "kind": "热菜",
+      "minutes": 18,
+      "ingredients": {
+        "葱": 40,
+        "豆腐": 300,
+        "酱油": 15,
+        "菜籽油": 15
+      },
+      "steps": [
+        "豆腐切厚片，葱切段。",
+        "油热后将豆腐煎至两面金黄。",
+        "放葱段、酱油和少许水，焖煮收汁。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/5/d/c/260x220_5d652a33508aad99b7155f866912b95c.jpg",
+      "url": "https://m.douguo.com/cookbook/1289333.html",
+      "title": "大葱烧豆腐",
+      "author": "_屎粒儿"
+    }
+  },
+  {
+    "dish": {
+      "id": "d20",
+      "name": "清炒莴笋",
+      "ingredients": "莴笋 盐 菜籽油",
+      "category": "家常综合",
+      "taste": "清淡",
+      "minutes": 20,
+      "kcal": null,
+      "likes": 24
+    },
+    "recipe": {
+      "name": "清炒莴笋",
+      "kind": "热菜",
+      "minutes": 10,
+      "ingredients": {
+        "莴笋": 300,
+        "盐": 2,
+        "菜籽油": 10
+      },
+      "steps": [
+        "莴笋去皮切薄片。",
+        "热锅加油，大火翻炒莴笋至断生。",
+        "撒盐炒匀，及时盛出。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/6/8/e/260x220_683d2d348e96a4b3cc83ff6dca5ae3ee.jpg",
+      "url": "https://m.douguo.com/cookbook/3356821.html",
+      "title": "清炒莴笋",
+      "author": "随心4589"
+    }
+  },
+  {
+    "dish": {
+      "id": "d21",
+      "name": "拍黄瓜",
+      "ingredients": "黄瓜 大蒜 香油 芝麻 醋 盐",
+      "category": "家常综合",
+      "taste": "清淡",
+      "minutes": 10,
+      "kcal": null,
+      "likes": 25
+    },
+    "recipe": {
+      "name": "拍黄瓜",
+      "kind": "凉菜",
+      "minutes": 8,
+      "ingredients": {
+        "黄瓜": 300,
+        "大蒜": 10,
+        "香油": 5,
+        "芝麻": 3,
+        "醋": 10,
+        "盐": 2
+      },
+      "steps": [
+        "黄瓜洗净拍裂，切段。",
+        "蒜末、盐、醋和香油调汁。",
+        "淋汁拌匀，撒上芝麻。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/5/b/c/260x220_5bc8753cdb8a6d68f9f6d26af047e9ac.jpg",
+      "url": "https://m.douguo.com/cookbook/1395000.html",
+      "title": "拍黄瓜",
+      "author": "小玉的厨房"
+    }
+  },
+  {
+    "dish": {
+      "id": "d22",
+      "name": "凉拌木耳",
+      "ingredients": "木耳 香菜 大蒜 醋 酱油 辣椒",
+      "category": "家常综合",
+      "taste": "香辣",
+      "minutes": 10,
+      "kcal": null,
+      "likes": 26
+    },
+    "recipe": {
+      "name": "凉拌木耳",
+      "kind": "凉菜",
+      "minutes": 12,
+      "ingredients": {
+        "木耳": 150,
+        "香菜": 10,
+        "大蒜": 10,
+        "醋": 12,
+        "酱油": 10,
+        "辣椒": 5
+      },
+      "steps": [
+        "泡好的木耳去蒂洗净，煮熟后沥干放凉。",
+        "香菜、辣椒、大蒜切碎。",
+        "加醋和酱油拌匀。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/2/9/7/260x220_2974697a2d24b3eced01c06452c4b387.jpg",
+      "url": "https://m.douguo.com/cookbook/3331364.html",
+      "title": "凉拌木耳",
+      "author": "蓓蓓美食手工坊"
+    }
+  },
+  {
+    "dish": {
+      "id": "d23",
+      "name": "醋拌藕片",
+      "ingredients": "莲藕 醋 白糖 盐",
+      "category": "家常综合",
+      "taste": "酸甜",
+      "minutes": 10,
+      "kcal": null,
+      "likes": 27
+    },
+    "recipe": {
+      "name": "醋拌藕片",
+      "kind": "凉菜",
+      "minutes": 12,
+      "ingredients": {
+        "莲藕": 250,
+        "醋": 15,
+        "白糖": 6,
+        "盐": 2
+      },
+      "steps": [
+        "莲藕去皮洗净切薄片。",
+        "入沸水煮熟后沥干放凉。",
+        "用醋、白糖和盐拌匀。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/e/5/d/260x220_1772176253426.jpg",
+      "url": "https://m.douguo.com/cookbook/3348795.html",
+      "title": "凉拌藕片+凉拌红肠",
+      "author": "太太乐鲜味厨房"
+    }
+  },
+  {
+    "dish": {
+      "id": "d24",
+      "name": "凉拌海带丝",
+      "ingredients": "海带 大蒜 香油 芝麻 酱油",
+      "category": "家常综合",
+      "taste": "清淡",
+      "minutes": 10,
+      "kcal": null,
+      "likes": 28
+    },
+    "recipe": {
+      "name": "凉拌海带丝",
+      "kind": "凉菜",
+      "minutes": 12,
+      "ingredients": {
+        "海带": 200,
+        "大蒜": 10,
+        "香油": 5,
+        "芝麻": 3,
+        "酱油": 10
+      },
+      "steps": [
+        "海带洗净切丝，煮熟沥干。",
+        "大蒜捣成泥，与酱油和香油调匀。",
+        "拌入海带丝，撒芝麻。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/8/4/c/260x220_84471fe1679159eaab9838e92070a47c.jpg",
+      "url": "https://m.douguo.com/cookbook/3358033.html",
+      "title": "酸辣凉拌海带丝",
+      "author": "小米粒喂食记"
+    }
+  },
+  {
+    "dish": {
+      "id": "d25",
+      "name": "白灼秋葵",
+      "ingredients": "秋葵 酱油 大蒜",
+      "category": "家常综合",
+      "taste": "清淡",
+      "minutes": 10,
+      "kcal": null,
+      "likes": 29
+    },
+    "recipe": {
+      "name": "白灼秋葵",
+      "kind": "凉菜",
+      "minutes": 10,
+      "ingredients": {
+        "秋葵": 250,
+        "酱油": 12,
+        "大蒜": 10
+      },
+      "steps": [
+        "秋葵洗净，整根放入沸水中煮熟。",
+        "沥干去蒂，对半切开摆盘。",
+        "淋上蒜末酱油汁。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/c/5/e/260x220_c5c6e9ded7a34e89fde298182e41a48e.jpg",
+      "url": "https://m.douguo.com/cookbook/3328756.html",
+      "title": "白灼秋葵",
+      "author": "兔子爱暖食"
+    }
+  },
+  {
+    "dish": {
+      "id": "d26",
+      "name": "糖拌番茄",
+      "ingredients": "番茄 白糖",
+      "category": "家常综合",
+      "taste": "酸甜",
+      "minutes": 10,
+      "kcal": null,
+      "likes": 30
+    },
+    "recipe": {
+      "name": "糖拌番茄",
+      "kind": "凉菜",
+      "minutes": 5,
+      "ingredients": {
+        "番茄": 300,
+        "白糖": 10
+      },
+      "steps": [
+        "番茄洗净去蒂，切块。",
+        "撒上白糖，拌匀后静置片刻。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/e/a/2/260x220_ea2a28c879f909a148d8a95735ab31a2.jpg",
+      "url": "https://m.douguo.com/cookbook/2167422.html",
+      "title": "白糖拌番茄",
+      "author": "田野厨娘"
+    }
+  },
+  {
+    "dish": {
+      "id": "d27",
+      "name": "紫菜蛋花汤",
+      "ingredients": "紫菜 鸡蛋 葱 盐",
+      "category": "家常综合",
+      "taste": "汤羹",
+      "minutes": 20,
+      "kcal": null,
+      "likes": 31
+    },
+    "recipe": {
+      "name": "紫菜蛋花汤",
+      "kind": "汤",
+      "minutes": 8,
+      "ingredients": {
+        "紫菜": 5,
+        "鸡蛋": 2,
+        "葱": 5,
+        "盐": 2
+      },
+      "steps": [
+        "鸡蛋打散，紫菜撕碎。",
+        "加水煮开，放入紫菜，缓慢淋入蛋液。",
+        "蛋液完全凝固后，加盐和葱花。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/4/9/0/260x220_49891d78047ede22fb3a9d277ff27d70.jpg",
+      "url": "https://m.douguo.com/cookbook/3271852.html",
+      "title": "紫菜蛋花汤",
+      "author": "果妈私房菜"
+    }
+  },
+  {
+    "dish": {
+      "id": "d28",
+      "name": "冬瓜排骨汤",
+      "ingredients": "冬瓜 猪排骨 猪肉 姜 盐",
+      "category": "家常综合",
+      "taste": "汤羹",
+      "minutes": 20,
+      "kcal": null,
+      "likes": 32
+    },
+    "recipe": {
+      "name": "冬瓜排骨汤",
+      "kind": "汤",
+      "minutes": 55,
+      "ingredients": {
+        "冬瓜": 250,
+        "排骨": 350,
+        "姜": 10,
+        "盐": 3
+      },
+      "steps": [
+        "排骨焯水洗净，冬瓜去皮切块。",
+        "排骨加姜片和足量清水煮开，转小火炖至熟软。",
+        "加入冬瓜继续煮至透明，放盐调味。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/6/7/2/260x220_67b20b484bb170444b15f6502e7ff422.jpg",
+      "url": "https://m.douguo.com/cookbook/2314723.html",
+      "title": "冬瓜排骨汤",
+      "author": "chihiro婷"
+    }
+  },
+  {
+    "dish": {
+      "id": "d29",
+      "name": "菌菇汤",
+      "ingredients": "香菇 金针菇 盐",
+      "category": "家常综合",
+      "taste": "汤羹",
+      "minutes": 20,
+      "kcal": null,
+      "likes": 33
+    },
+    "recipe": {
+      "name": "菌菇汤",
+      "kind": "汤",
+      "minutes": 15,
+      "ingredients": {
+        "香菇": 100,
+        "金针菇": 100,
+        "盐": 2
+      },
+      "steps": [
+        "香菇切片，金针菇去根洗净。",
+        "水开后放入香菇和金针菇，煮至熟透。",
+        "加盐调味，趁热盛出。"
+      ]
+    },
+    "photo": {
+      "src": "https://cp1.douguo.com/upload/caiku/b/f/2/260x220_bf75acdb3e8796e50a428dd0bbede4c2.jpg",
+      "url": "https://m.douguo.com/cookbook/3323900.html",
+      "title": "番茄菌菇汤",
+      "author": "Lilyhuaya"
+    }
+  },
+  {
+    "dish": {
+      "id": "dg1710154",
+      "name": "土豆炖牛肉",
+      "ingredients": "牛腩 土豆 姜 香叶 八角 花椒 冰糖 酱油 料酒 盐",
+      "category": "豆果食谱",
+      "taste": "热菜",
+      "minutes": 90,
+      "likes": 0
+    },
+    "recipe": {
+      "name": "土豆炖牛肉",
+      "kind": "热菜",
+      "minutes": 90,
+      "ingredients": {
+        "牛腩": 350,
+        "土豆": 250,
+        "姜": 8,
+        "香叶": 1,
+        "八角": 2,
+        "花椒": 2,
+        "冰糖": 8,
+        "酱油": 25,
+        "料酒": 10,
+        "盐": 2
+      },
+      "steps": [
+        "牛腩切块焯水，土豆去皮切块。",
+        "牛腩加姜、香料、冰糖、料酒和酱油，加水小火炖软。",
+        "放入土豆炖透，加盐收汁。"
+      ]
+    },
+    "photo": {
+      "id": "dg1710154",
+      "title": "土豆炖牛肉",
+      "url": "https://www.douguo.com/cookbook/1710154.html",
+      "author": "小羽私厨",
+      "src": "https://cp1.douguo.com/upload/caiku/3/0/2/260x220_300653d7f789ba8b6e3e8b60f943c252.jpg",
+      "parts": [
+        "牛腩 500克",
+        "土豆 2个",
+        "姜片 3片",
+        "香叶 2片",
+        "八角 1个",
+        "花椒 20粒",
+        "冰糖 7颗",
+        "生抽 30克",
+        "料酒 15克",
+        "盐 2克",
+        "老抽 15克"
+      ]
+    },
+    "source": {
+      "id": "dg1710154",
+      "title": "土豆炖牛肉",
+      "url": "https://www.douguo.com/cookbook/1710154.html",
+      "author": "小羽私厨",
+      "src": "https://cp1.douguo.com/upload/caiku/3/0/2/260x220_300653d7f789ba8b6e3e8b60f943c252.jpg",
+      "parts": [
+        "牛腩 500克",
+        "土豆 2个",
+        "姜片 3片",
+        "香叶 2片",
+        "八角 1个",
+        "花椒 20粒",
+        "冰糖 7颗",
+        "生抽 30克",
+        "料酒 15克",
+        "盐 2克",
+        "老抽 15克"
+      ]
+    }
+  },
+  {
+    "dish": {
+      "id": "dg3358865",
+      "name": "葱油拌面",
+      "ingredients": "瘦猪肉 鸡蛋 葱 面条 菜籽油 酱油",
+      "category": "豆果食谱",
+      "taste": "主食",
+      "minutes": 15,
+      "likes": 0
+    },
+    "recipe": {
+      "name": "葱油拌面",
+      "kind": "主食",
+      "minutes": 15,
+      "ingredients": {
+        "瘦猪肉": 80,
+        "鸡蛋": 1,
+        "葱": 30,
+        "面条": 200,
+        "菜籽油": 15,
+        "酱油": 12
+      },
+      "steps": [
+        "面条煮熟捞出，鸡蛋炒熟备用。",
+        "小火煎香葱段，加入肉末炒熟，加酱油拌匀。",
+        "葱油肉末浇在面上，配鸡蛋拌开。"
+      ]
+    },
+    "photo": {
+      "id": "dg3358865",
+      "title": "葱油拌面",
+      "url": "https://www.douguo.com/cookbook/3358865.html",
+      "author": "张小厨厨房",
+      "src": "https://cp1.douguo.com/upload/caiku/3/c/1/260x220_3c09d118f6390b0948dc8504eedd0aa1.jpg",
+      "parts": [
+        "瘦肉 1块",
+        "鸡蛋 1个",
+        "葱 4根",
+        "面饼 1块"
+      ]
+    },
+    "source": {
+      "id": "dg3358865",
+      "title": "葱油拌面",
+      "url": "https://www.douguo.com/cookbook/3358865.html",
+      "author": "张小厨厨房",
+      "src": "https://cp1.douguo.com/upload/caiku/3/c/1/260x220_3c09d118f6390b0948dc8504eedd0aa1.jpg",
+      "parts": [
+        "瘦肉 1块",
+        "鸡蛋 1个",
+        "葱 4根",
+        "面饼 1块"
+      ]
+    }
+  },
+  {
+    "dish": {
+      "id": "dg3350708",
+      "name": "宫保鸡丁",
+      "ingredients": "鸡腿肉 花生 料酒 酱油 白糖 盐 胡椒 花椒 葱 姜 大蒜 辣椒 菜籽油",
+      "category": "豆果食谱",
+      "taste": "热菜",
+      "minutes": 25,
+      "likes": 0
+    },
+    "recipe": {
+      "name": "宫保鸡丁",
+      "kind": "热菜",
+      "minutes": 25,
+      "ingredients": {
+        "鸡腿肉": 300,
+        "花生": 30,
+        "料酒": 8,
+        "酱油": 12,
+        "白糖": 6,
+        "盐": 2,
+        "胡椒": 1,
+        "花椒": 2,
+        "葱": 20,
+        "姜": 5,
+        "大蒜": 6,
+        "辣椒": 5,
+        "菜籽油": 15
+      },
+      "steps": [
+        "鸡腿肉切丁，用料酒、盐和胡椒拌匀。",
+        "热油炒香花椒、辣椒和姜蒜，下鸡丁炒熟。",
+        "放葱段、酱油、白糖收汁，拌入熟花生。"
+      ]
+    },
+    "photo": {
+      "id": "dg3350708",
+      "title": "宫保鸡丁",
+      "url": "https://www.douguo.com/cookbook/3350708.html",
+      "author": "易马",
+      "src": "https://cp1.douguo.com/upload/caiku/2/5/e/260x220_2561518bebc4639dc362fbe4c36d7a9e.jpg",
+      "parts": [
+        "鸡腿丁 800克",
+        "花生 80克（一把）",
+        "料酒，生抽，老抽，糖，盐，胡椒面 按步骤用量",
+        "花椒粒，葱姜蒜，干辣椒"
+      ]
+    },
+    "source": {
+      "id": "dg3350708",
+      "title": "宫保鸡丁",
+      "url": "https://www.douguo.com/cookbook/3350708.html",
+      "author": "易马",
+      "src": "https://cp1.douguo.com/upload/caiku/2/5/e/260x220_2561518bebc4639dc362fbe4c36d7a9e.jpg",
+      "parts": [
+        "鸡腿丁 800克",
+        "花生 80克（一把）",
+        "料酒，生抽，老抽，糖，盐，胡椒面 按步骤用量",
+        "花椒粒，葱姜蒜，干辣椒"
+      ]
+    }
+  },
+  {
+    "dish": {
+      "id": "dg1152329",
+      "name": "南瓜粥",
+      "ingredients": "南瓜 糯米粉 冰糖",
+      "category": "豆果食谱",
+      "taste": "主食",
+      "minutes": 25,
+      "likes": 0
+    },
+    "recipe": {
+      "name": "南瓜粥",
+      "kind": "主食",
+      "minutes": 25,
+      "ingredients": {
+        "南瓜": 250,
+        "糯米粉": 40,
+        "冰糖": 15
+      },
+      "steps": [
+        "南瓜去皮切片，加水煮软后压成泥。",
+        "糯米粉用凉水调匀，边搅拌边倒入锅中。",
+        "小火煮熟，加冰糖搅至溶化。"
+      ]
+    },
+    "photo": {
+      "id": "dg1152329",
+      "title": "韩式南瓜粥#甜蜜神厨#",
+      "url": "https://www.douguo.com/cookbook/1152329.html",
+      "author": "深蓝小米粥",
+      "src": "https://cp1.douguo.com/upload/caiku/e/e/6/260x220_ee2d6d2dbbeba7a93e6861637a957c76.jpg",
+      "parts": [
+        "去皮南瓜 250g",
+        "清水A 250g",
+        "冰糖（打磨成冰糖粉） 30-40克",
+        "水磨糯米粉 40g",
+        "清水B 50g"
+      ]
+    },
+    "source": {
+      "id": "dg1152329",
+      "title": "韩式南瓜粥#甜蜜神厨#",
+      "url": "https://www.douguo.com/cookbook/1152329.html",
+      "author": "深蓝小米粥",
+      "src": "https://cp1.douguo.com/upload/caiku/e/e/6/260x220_ee2d6d2dbbeba7a93e6861637a957c76.jpg",
+      "parts": [
+        "去皮南瓜 250g",
+        "清水A 250g",
+        "冰糖（打磨成冰糖粉） 30-40克",
+        "水磨糯米粉 40g",
+        "清水B 50g"
+      ]
+    }
+  },
+  {
+    "dish": {
+      "id": "dg3268097",
+      "name": "蒜泥白肉",
+      "ingredients": "五花肉 大蒜 姜 葱 料酒 酱油 醋 香油 白糖 芝麻 盐",
+      "category": "豆果食谱",
+      "taste": "凉菜",
+      "minutes": 40,
+      "likes": 0
+    },
+    "recipe": {
+      "name": "蒜泥白肉",
+      "kind": "凉菜",
+      "minutes": 40,
+      "ingredients": {
+        "五花肉": 280,
+        "大蒜": 25,
+        "姜": 8,
+        "葱": 10,
+        "料酒": 10,
+        "酱油": 15,
+        "醋": 8,
+        "香油": 5,
+        "白糖": 3,
+        "芝麻": 4,
+        "盐": 2
+      },
+      "steps": [
+        "五花肉加姜葱、盐和料酒煮透，放凉切薄片。",
+        "蒜泥用酱油、醋、白糖和香油调开。",
+        "将肉片铺盘，淋上蒜汁，撒熟芝麻。"
+      ]
+    },
+    "photo": {
+      "id": "dg3268097",
+      "title": "蒜泥白肉",
+      "url": "https://www.douguo.com/cookbook/3268097.html",
+      "author": "Only扬扬",
+      "src": "https://cp1.douguo.com/upload/caiku/2/6/c/260x220_2611670de451ceef2ceecab41c902e7c.jpg",
+      "parts": [
+        "五花肉 400g",
+        "大蒜 1头",
+        "姜 适量",
+        "小葱 3棵",
+        "味达美葱姜料酒 1勺",
+        "热油 1勺",
+        "味达美味极鲜 2勺",
+        "味达美初小米醋 1勺",
+        "盐 适量",
+        "糖 1小勺",
+        "香油 半勺",
+        "熟芝麻 适量"
+      ]
+    },
+    "source": {
+      "id": "dg3268097",
+      "title": "蒜泥白肉",
+      "url": "https://www.douguo.com/cookbook/3268097.html",
+      "author": "Only扬扬",
+      "src": "https://cp1.douguo.com/upload/caiku/2/6/c/260x220_2611670de451ceef2ceecab41c902e7c.jpg",
+      "parts": [
+        "五花肉 400g",
+        "大蒜 1头",
+        "姜 适量",
+        "小葱 3棵",
+        "味达美葱姜料酒 1勺",
+        "热油 1勺",
+        "味达美味极鲜 2勺",
+        "味达美初小米醋 1勺",
+        "盐 适量",
+        "糖 1小勺",
+        "香油 半勺",
+        "熟芝麻 适量"
+      ]
+    }
+  },
+  {
+    "dish": {
+      "id": "dg1195742",
+      "name": "凉拌豆腐",
+      "ingredients": "豆腐 花生 香菜 醋 酱油 鸡精 白糖 辣椒油 香油",
+      "category": "豆果食谱",
+      "taste": "凉菜",
+      "minutes": 12,
+      "likes": 0
+    },
+    "recipe": {
+      "name": "凉拌豆腐",
+      "kind": "凉菜",
+      "minutes": 12,
+      "ingredients": {
+        "豆腐": 300,
+        "花生": 20,
+        "香菜": 8,
+        "醋": 5,
+        "酱油": 5,
+        "鸡精": 1,
+        "白糖": 2,
+        "辣椒油": 5,
+        "香油": 3
+      },
+      "steps": [
+        "豆腐切块焯熟，沥水放凉。",
+        "调匀醋、酱油、鸡精、糖和两种油。",
+        "浇上料汁，撒香菜和熟花生碎。"
+      ]
+    },
+    "photo": {
+      "id": "dg1195742",
+      "title": "凉拌豆腐",
+      "url": "https://www.douguo.com/cookbook/1195742.html",
+      "author": "Tania美女",
+      "src": "https://cp1.douguo.com/upload/caiku/c/6/c/260x220_c69ec6e40f4c75d768344f561f7969fc.jpg",
+      "parts": [
+        "绢豆腐 一块",
+        "花生米 若干",
+        "香菜",
+        "陈醋 1小勺",
+        "生抽 2小勺",
+        "鸡精",
+        "白糖",
+        "自制辣椒油",
+        "香油"
+      ]
+    },
+    "source": {
+      "id": "dg1195742",
+      "title": "凉拌豆腐",
+      "url": "https://www.douguo.com/cookbook/1195742.html",
+      "author": "Tania美女",
+      "src": "https://cp1.douguo.com/upload/caiku/c/6/c/260x220_c69ec6e40f4c75d768344f561f7969fc.jpg",
+      "parts": [
+        "绢豆腐 一块",
+        "花生米 若干",
+        "香菜",
+        "陈醋 1小勺",
+        "生抽 2小勺",
+        "鸡精",
+        "白糖",
+        "自制辣椒油",
+        "香油"
+      ]
+    }
+  },
+  {
+    "dish": {
+      "id": "dg1255090",
+      "name": "玉米排骨汤",
+      "ingredients": "排骨 玉米 胡萝卜 马蹄 姜 盐",
+      "category": "豆果食谱",
+      "taste": "汤",
+      "minutes": 70,
+      "likes": 0
+    },
+    "recipe": {
+      "name": "玉米排骨汤",
+      "kind": "汤",
+      "minutes": 70,
+      "ingredients": {
+        "排骨": 350,
+        "玉米": 200,
+        "胡萝卜": 120,
+        "马蹄": 80,
+        "姜": 5,
+        "盐": 3
+      },
+      "steps": [
+        "排骨焯水，玉米切段，胡萝卜和马蹄去皮切块。",
+        "排骨和姜加清水煮沸，转小火炖至肉软。",
+        "放入玉米、胡萝卜和马蹄，煮透后加盐。"
+      ]
+    },
+    "photo": {
+      "id": "dg1255090",
+      "title": "玉米排骨汤",
+      "url": "https://www.douguo.com/cookbook/1255090.html",
+      "author": "JUJURAI",
+      "src": "https://cp1.douguo.com/upload/caiku/f/b/a/260x220_fb6d6721d652058ffde76f32cc1d623a.jpg",
+      "parts": [
+        "排骨 500g",
+        "玉米 1个",
+        "胡萝卜 1个",
+        "马蹄 5颗",
+        "盐 1茶匙",
+        "水 2L",
+        "姜 5g"
+      ]
+    },
+    "source": {
+      "id": "dg1255090",
+      "title": "玉米排骨汤",
+      "url": "https://www.douguo.com/cookbook/1255090.html",
+      "author": "JUJURAI",
+      "src": "https://cp1.douguo.com/upload/caiku/f/b/a/260x220_fb6d6721d652058ffde76f32cc1d623a.jpg",
+      "parts": [
+        "排骨 500g",
+        "玉米 1个",
+        "胡萝卜 1个",
+        "马蹄 5颗",
+        "盐 1茶匙",
+        "水 2L",
+        "姜 5g"
+      ]
+    }
+  }
+]

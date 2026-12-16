@@ -1,0 +1,31 @@
+body.locked :is(.siteBar,main,#plan,#pages){display:none!important}
+#authScreen{min-height:100dvh;display:grid;place-items:center;padding:24px 16px;font-size:15px;background:linear-gradient(135deg,#fff2df,#faf9f6 65%)}
+.authBox{width:min(880px,100%);display:grid;grid-template-columns:1fr 1.04fr;background:white;overflow:hidden;border-radius:24px;border:1px solid #eedfce;box-shadow:0 18px 60px #72310710}
+.authArt{background:#ffeacf url("../images/supper.svg") center 80% / 145% auto no-repeat;padding:64px 36px;color:#743414}
+.authArt strong{font-size:33px}
+.authArt p{margin:.65em 0;color:#915630}
+#authForm{padding:44px 38px;min-width:0}
+#authForm h1{font-weight:700;text-align:left;padding:0;margin:0 0 22px;font-size:25px}
+#authForm label{display:block;font-weight:600;margin:15px 0 8px}
+#authForm input:not([type=checkbox]){width:100%;font:inherit;font-weight:400;font-size:16px;border:1px solid #e3d8cf;border-radius:11px;padding:13px;margin-top:7px;background:#fffdfa}
+#authForm input::placeholder{font-size:13px;color:#958a82}
+#authForm small{font-size:13px;display:block;line-height:1.65}
+#authForm .bindOld{font-size:14px;cursor:pointer}
+.bindOld input{accent-color:#cf520f;vertical-align:middle;margin-right:6px}
+#authError{color:#ab3318;font-size:14px;min-height:25px}
+#authForm button{width:100%;font-weight:600}
+.authSubmit{border-radius:12px;color:white;background:#d95712;padding:13px;font-size:16px}
+.authSubmit:disabled{opacity:.55}
+#authSwitch{color:var(--accent);margin-top:18px;font-size:14px}
+.accountSettings{display:flex;align-items:center;flex-wrap:wrap;gap:16px;margin-top:16px;font-size:15px;overflow-wrap:anywhere}
+.accountSettings span{margin-right:auto}
+.accountSettings button{color:var(--accent);padding:8px}
+@media(max-width:740px){
+.authBox{grid-template-columns:100%;max-width:440px}
+.authArt{padding:24px 18px;background-size:auto 95%;background-position:right -46px center}
+.authArt strong{display:block;width:max-content;font-size:23px;text-shadow:1px 1px 2px #ffeacf}
+.authArt p{display:none}
+#authForm{padding:24px 21px}
+#authForm h1{font-size:21px}
+.accountSettings span{width:100%}
+}

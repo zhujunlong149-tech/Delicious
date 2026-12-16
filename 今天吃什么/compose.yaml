@@ -1,0 +1,68 @@
+name: meal-share
+x-app: &app
+  build: .
+  image: meal-share-web:local
+  restart: unless-stopped
+  environment: &db-settings
+    DB_HOST: db
+    DB_NAME: meal_share
+    DB_USER: meal_app
+    DB_PASSWORD: ${DB_PASSWORD:?run deploy.py first}
+    MEAL_ENV: ${MEAL_ENV:?run deploy.py first}
+services:
+  db:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: meal_share
+      MYSQL_USER: meal_app
+      MYSQL_PASSWORD: ${DB_PASSWORD:?missing DB_PASSWORD}
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:?missing DB_ROOT_PASSWORD}
+    volumes:
+      - database:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "MYSQL_PWD=$$MYSQL_PASSWORD mysql -h127.0.0.1 -u$$MYSQL_USER -D meal_share -e 'SELECT 1'"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 30s
+  app:
+    <<: *app
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD","python","-c","from urllib.request import urlopen;urlopen('http://127.0.0.1:8000/api/health',timeout=4)"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+  review:
+    <<: *app
+    environment:
+      <<: *db-settings
+      REVIEW_KEY: ${REVIEW_KEY:?missing REVIEW_KEY}
+    command: ["python","-m","uvicorn","review:app","--host","0.0.0.0","--port","8800"]
+    ports:
+      - "127.0.0.1:8800:8800"
+    depends_on:
+      app:
+        condition: service_healthy
+  gateway:
+    image: caddy:2
+    restart: unless-stopped
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:?missing SITE_ADDRESS}
+    depends_on:
+      app:
+        condition: service_healthy
+    ports:
+      - "${HTTP_BIND:?missing HTTP_BIND}:80"
+      - "${HTTPS_BIND:?missing HTTPS_BIND}:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - certificates:/data
+      - caddy_config:/config
+volumes:
+  database:
+  certificates:
+  caddy_config:

@@ -1,0 +1,62 @@
+#plan{width:min(94%,var(--width));margin:auto;padding-bottom:calc(8rem + env(safe-area-inset-bottom));color:#242931;font-size:1.15rem}
+#plan h1{position:relative}
+#return{position:absolute;left:0;top:0;height:100%;width:3rem;text-align:left;font:2.9rem/1 Arial}
+#plan .split,.switcher button,.plate,.buyItem button,.buyItem div,.actions button{display:flex;align-items:center}
+#plan .split{gap:.55rem}
+#plan .split>:first-child{margin-right:auto}
+#plan .topRow{margin:.4rem 0 .75rem}
+#plan .topRow h2{font-size:1.67rem}
+#plan small{font-size:1.02rem;font-weight:400}
+.pill,.quick button{border-radius:2rem;background:#fffaf4;border:1px solid #e6d7c9;color:#a4511e;padding:.58rem .86rem;font-weight:600;font-size:1rem;white-space:nowrap}
+.quick{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.7rem}
+.quick button{font-size:14px}
+.tools small{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0}
+.switcher{display:grid;grid-template-columns:repeat(3,1fr);background:#f2e7de;border:1px solid #eadcd0;padding:.25rem;border-radius:.7rem}
+.switcher button{justify-content:center;gap:.3rem;padding:.83rem 0;color:#757278;font-weight:600;border-radius:.55rem}
+.switcher svg,.actions svg{color:var(--accent);width:1.23em;height:1.23em}
+.switcher [aria-pressed=true]{color:#aa4812;background:#fffdfa;box-shadow:0 2px 7px #8c4c2112}
+#plan>.between{padding:1.35rem 0;color:#af521b;font-size:1.06rem}
+#plan .sheet{background:#fffdf9;padding:1rem}
+.tip{border-radius:.38rem;background:#fff3e8;color:#875129;padding:.65rem .78rem;font-size:1.04rem;line-height:1.68;overflow-wrap:anywhere}
+.plate,.cook{border-bottom:1px solid #eee3da;padding:1.1rem 0;gap:.8rem}
+.plate:last-child,.cook:last-child{border-bottom:none}
+.plate .food{width:5.4rem}
+.plate div{flex:1}
+.plate b,.plate small,.cook small{display:block}
+.plate b,.cook b{font-size:1.33rem}
+.plate small,.cook small{line-height:1.9}
+.plate small:first-child,.buyItem strong{color:#b95815}
+.sheet progress{width:100%;height:.6rem;accent-color:#ed7a2e;margin:.75rem 0}
+.sheet label{display:flex;align-items:center;color:var(--muted);font-size:1.05rem}
+.sheet input{width:1.3rem;height:1.3rem;accent-color:var(--orange)}
+.sheet .between b{color:#805333}
+.buyGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+.buyItem{border:1px solid #e8e0da;background:white;border-radius:.52rem;padding:.6rem;line-height:1.6}
+.buyItem button{width:100%;gap:.4rem}
+.buyItem button span{width:1.55rem;height:1.55rem;border:1px solid #c8c6c2;border-radius:50%;color:white;display:grid;place-content:center}
+.buyItem button[aria-pressed=true] span{background:#e77421;border-color:#e77421}
+.buyItem button[aria-pressed=true] b{text-decoration:line-through;color:#888}
+.buyItem em{margin-left:auto;font-size:.9rem;color:#34745a;font-style:normal}
+.buyItem div{justify-content:space-between;margin-left:1.95rem;font-size:1rem}
+.buyItem div button{width:auto;font-size:.92rem;color:#895126}
+.cook{padding-top:.25rem}
+.cook .between>div:last-child{text-align:right}
+.cook .difficulty{color:#ad6509}
+.cook .pill{border-radius:.35rem;padding:.4rem .68rem}
+.cook summary{cursor:pointer;color:#a34810;font-size:1.05rem}
+.cook ol{padding-left:1.7rem;margin:.5rem 0 0;line-height:1.95;color:#41414b;font-size:1.21rem}
+.actions{position:fixed;bottom:0;left:0;right:0;display:grid;grid-template-columns:1fr 1fr 2fr;background:#fffcf7;border-top:1px solid var(--edge);padding:.8rem max(3%,calc((100% - var(--width))/2)) calc(.8rem + env(safe-area-inset-bottom));z-index:6}
+.actions button{flex-direction:column;justify-content:center;gap:.25rem;color:#5e5752;font-size:1rem}
+.actions svg{font-size:1.48rem;color:inherit}
+#advance{font-size:1.28rem;min-height:4.3rem;color:white;background:var(--orange);border-radius:.5rem;font-weight:600}
+@media(max-width:360px){#plan .topRow h2{font-size:1.5rem}.buyItem div{margin-left:0}.pill{padding:.56rem .7rem}}
+.mise{margin:.5rem 0;padding:.75rem;border-radius:.5rem;color:#80502b;font-size:1.04rem;background:#faf1e6;line-height:1.8}
+.buyItem button .mini{border-radius:.32rem;background:#fff5eb;border:0;font-size:1.14rem}
+.buyItem button[aria-pressed=true] .mini{background:#fff5eb}
+.buyItem button{gap:.28rem}
+.buyItem b{font-size:1.08rem}
+.buyItem div{margin-top:.25rem}
+.sheet progress{appearance:none;border:0;border-radius:10px;height:.36rem;overflow:hidden;background:#edeaf1}
+.sheet progress::-webkit-progress-bar{background:#edeaf1}
+.sheet progress::-webkit-progress-value{background:var(--orange)}
+@media(max-width:360px){.buyItem button .mini{display:none}}

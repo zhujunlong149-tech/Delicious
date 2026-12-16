@@ -4,16 +4,22 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f7f5f1">
+  <link rel="icon" href="images/supper.svg">
   <title>今天吃什么</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="app.js" defer></script>
-  <link rel="stylesheet" href="pages.css">
-  <link rel="stylesheet" href="planner.css">
-  <script src="kitchen.js" defer></script>
-  <script src="planner.js" defer></script>
-  <script src="dish-photos.js" defer></script><script src="forum.js" defer></script><script src="pages.js" defer></script>
-  <link rel="stylesheet" href="ui.css"><link rel="stylesheet" href="forum.css"></head>
-<body>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/planner.css">
+  <link rel="stylesheet" href="css/ui.css">
+  <link rel="stylesheet" href="css/forum.css">
+  <script src="js/app.js" defer></script>
+  <script src="js/tools.js" defer></script>
+  <script src="js/planner.js" defer></script>
+  <script src="js/forum.js" defer></script>
+  <link rel="stylesheet" href="css/auth.css">
+  <script src="js/auth.js" defer></script>
+  <script src="js/sync.js" defer></script>
+</head>
+<body class="locked">
 <div class="siteBar">
     <button id="brand"><svg viewBox="0 0 46 44" aria-hidden="true"><path d="M13 17C7 8 21 8 20 15c2-12 17-12 16 2" fill="none" stroke="#fb782c" stroke-width="4" stroke-linecap="round"/><path d="M34 12 43 2" stroke="#673718" stroke-width="3.6" stroke-linecap="round"/><path fill="#fa681b" d="M3 19h40q-2 16-15 18v3H17v-3Q5 34 3 19"/><path d="M15 25v2m15-2v2m-10 2q3 4 6 0" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round"/></svg>今天吃什么</button>
     <nav aria-label="主导航">
@@ -55,7 +61,6 @@
       <button><i data-icon="calendar"></i>多日计划<small>2–7天安排</small></button>
       <button><i data-icon="bike"></i>随机外卖<small>帮你选一餐</small></button>
     </section>
-    <button class="pot" id="pot"><i data-icon="pot"></i>今晚吃火锅<small id="potCount"></small></button>
       <section class="ideas"><header><h2>今日灵感</h2><button id="shuffle">换一批</button></header><div id="picks"></div></section>
     </aside>
   </main>
@@ -71,9 +76,3 @@
   </dialog>
   <dialog id="editor"></dialog></body>
 </html>
-
-
-
-
-
-

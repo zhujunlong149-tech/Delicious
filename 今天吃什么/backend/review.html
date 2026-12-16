@@ -1,0 +1,59 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>菜谱审核 · 今天吃什么</title>
+<style>
+body{max-width:800px;margin:40px auto;padding:0 16px;background:#faf7f2;color:#382b22;font:16px/1.7 system-ui}
+header{display:flex;align-items:center;justify-content:space-between}article{padding:24px;background:white;border:1px solid #eee2d7;border-radius:18px;margin:18px 0}
+p{white-space:pre-wrap;overflow-wrap:anywhere}img{max-width:100%;max-height:360px;border-radius:12px}
+button{padding:10px 18px;border:0;border-radius:10px;background:#ffebdb;color:#a63b08;cursor:pointer;font:inherit;margin-right:8px}
+article button:first-of-type{background:#c7490c;color:white}small{color:#9c501a}
+</style>
+<header><h1>菜谱审核</h1><button onclick="load()">刷新列表</button></header><button onclick="load()">待审核菜谱</button><button onclick="moderate()">饭友圈管理</button><main></main>
+<script>
+const key=location.hash.slice(1)||sessionStorage.review;
+if(key)sessionStorage.review=key;
+history.replaceState(null,"","/");
+const main=document.querySelector("main");
+async function api(data){
+ const r=await fetch("/queue",{headers:{"X-Review":key,"Content-Type":"application/json"},method:data?"POST":"GET",body:JSON.stringify(data)});
+ if(!r.ok)throw Error(r.status===409?"菜谱已变更，请刷新列表":"无法审核，请重新打开审核工具");
+ return r.json();
+}
+async function moderate(){
+ const headers={"X-Review":key};
+ const res=await fetch("/moderation",{headers,cache:"no-store"});
+ if(!res.ok){main.textContent="无法读取，请重新打开审核工具";return}
+ const data=await res.json();
+ main.textContent="最近的帖子与回复（各 100 条）";
+ for(const kind of ["topic","reply"])for(const row of data[kind]){
+  const card=document.createElement("article");
+  const h=document.createElement("h3"),p=document.createElement("p"),btn=document.createElement("button");
+  h.textContent=row.author+" · "+(row.title||"回复帖子 #"+row.tid)+" #"+row.id;
+  p.textContent=row.body;btn.textContent=kind==="topic"?"删除帖子及回复":"删除回复";
+  btn.onclick=async()=>{
+   if(!confirm("确认"+btn.textContent+"？删除后不可恢复。"))return;
+   const r=await fetch("/moderation/"+kind+"/"+row.id,{method:"DELETE",headers});
+   if(r.ok)card.remove();else alert("删除失败，请刷新")
+  };
+  card.append(h,p,btn);main.append(card);
+ }
+}
+async function load(){
+ try{
+ const list=await api(); main.textContent=list.length?"待审核 "+list.length+" 道":"暂无待审核菜谱";
+ for(const {id,stamp,author,snapshot:d,to_forum} of list){
+  const card=document.createElement("article");main.append(card);
+  function add(tag,text){const e=document.createElement(tag);e.textContent=text;card.append(e);return e}
+  add("small",author+" · "+d.minutes+" 分钟 · "+(to_forum?"公开并分享至饭友圈":"公开到菜品"));
+  add("h2",d.name);
+  if(d.photo)add("img","").src=d.photo;
+  add("b","食材与用量");add("p",d.ingredients);add("b","制作步骤");add("p",d.steps);
+  for(const approve of [true,false])add("button",approve?"通过并发布":"退回修改").onclick=async()=>{
+   const reason=approve?"":prompt("请输入退回原因");
+   if(reason===null||(!approve&&!reason.trim()))return;
+   try{await api({id,stamp,approve,reason});await load()}catch(e){alert(e.message)}
+  };
+ }
+ }catch(e){main.textContent=e.message}
+}
+load();
+</script></html>

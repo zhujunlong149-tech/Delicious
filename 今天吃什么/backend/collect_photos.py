@@ -4,14 +4,11 @@ import html
 import json
 import re
 import time
-from pathlib import Path
 from urllib.parse import quote, urlparse
 from urllib.robotparser import RobotFileParser
 
 import httpx
 
-ROOT = Path(__file__).resolve().parents[1] / "frontend"
-INDEX = ROOT / "dish-photos.js"
 BASE = "https://m.douguo.com"
 AGENT = "RecipeStudentProject/1.0"
 rules = {}
@@ -60,8 +57,12 @@ def find_photo(client, name):
 
 
 def main():
-    names = re.findall(r"^([^|\n]+)\|(?:热菜|凉菜|汤)\|", (ROOT/"kitchen.js").read_text("utf-8"), re.M)
-    photos = json.loads(INDEX.read_text("utf-8").split("=",1)[1].strip().rstrip(";")) if INDEX.exists() else {}
+    from database import connection, encode
+    with connection() as cur:
+        cur.execute("SELECT name,photo FROM recipes")
+        rows=cur.fetchall()
+    names=[x["name"] for x in rows]
+    photos={x["name"]:json.loads(x["photo"]) for x in rows if json.loads(x["photo"] or "null")}
     with httpx.Client(headers={"User-Agent":AGENT},timeout=8) as client:
         for name in names:
             if sys.argv[1:] and name not in sys.argv[1:]:
@@ -72,9 +73,8 @@ def main():
                     photo = find_photo(client,"凉拌藕片")
                 if photo:
                     photos[name] = photo
-                    tmp = INDEX.with_suffix(".tmp")
-                    tmp.write_text("window.dishPhotos = "+json.dumps(photos,ensure_ascii=False,indent=2)+";\n","utf-8")
-                    tmp.replace(INDEX)
+                    with connection() as cur:
+                        cur.execute("UPDATE recipes SET photo=%s WHERE name=%s",(encode(photo),name))
                 print(name, "OK" if photo else "skipped",flush=True)
             except httpx.HTTPError as e:
                 print(name, type(e).__name__,flush=True)

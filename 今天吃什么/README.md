@@ -1,16 +1,50 @@
-# 今天吃什么 · 第 1 步
+# 今天吃什么
 
-用 VS Code 打开 今天吃什么 整个目录，按 Ctrl+Shift+B 启动。也可以在项目目录运行 python start.py。用 Ctrl+C 停止。修改 Python 后重新启动，修改网页后刷新。
+跨电脑安装与容器上线参见 [部署指南](部署指南.md)。前端使用相对地址 /api，FastAPI 同时提供网页和接口。
 
-前端 http://127.0.0.1:5173/ 使用独立的静态服务。后端 http://127.0.0.1:8000/docs 提供接口文档。浏览器通过 frontend/app.js 调用 backend/main.py 的 GET /api/health。只检查 API，不访问 MySQL。
+## 启动
 
-当前电脑可复用工作区已有的 Python 3.12 环境。移动目录或更换电脑时，在项目根目录用 Windows PowerShell 建立自己的环境（优先使用 .venv）。
+本机 MySQL 服务启动后，双击「启动网站.cmd」，也可以在项目目录运行 python start.py，或在 VS Code 中按 Ctrl+Shift+B。使用 Ctrl+C 停止当前终端启动的服务。前端 http://127.0.0.1:5173/ ，接口文档 http://127.0.0.1:5173/docs 。
 
-```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r backend/requirements.txt
-python start.py
-```
+项目使用 Python 3.12，依赖见 backend/requirements.txt。换电脑时先创建 .venv 并安装依赖。在尚未建库的 Windows 机器上，用支持 tkinter 的 Python 运行 backend/setup_mysql.py。已有库请恢复对应的 backend/.env 配置。不要分享配置文件、旧 SQLite 文件或个人数据库备份。
 
-页面结构和样式分别放在 frontend/index.html 和 frontend/style.css。当前未引入 Vue，也没有菜谱、用户或数据库业务逻辑。
+## 前端目录
 
+- frontend/index.html 是网站入口。
+- frontend/js 放置页面逻辑。app.js 管理首页，planner.js 负责配餐，forum.js 负责饭友圈，sync.js 从 FastAPI 加载数据后再加载 pages.js。
+- frontend/css 放置基础样式、响应式布局和各模块样式。
+- frontend/images 放置本地图形资源。菜谱与配图链接由 /api/recipes 提供。
+
+## 存储
+
+使用 DBeaver 连接本机 3306，刷新 meal_share 库。recipes 保存菜品、配方、来源、图片网址。members 记录用户标识和版本，accounts 保存用户名、独立盐值及密码哈希，login_sessions 保存会话摘要和到期时间，member_data 用 JSON 分模块保存资料、收藏、自建菜谱、食记、忌口、冰箱、菜单和偏好。用户上传的图片以编码数据随记录保存。topic、reply、mark 保存帖子、回复、点赞及收藏。migrations 记录初始化版本。
+
+首次启动时，backend/database.py 读取 catalog.json 和原 forum.sqlite3（如有），导入一次，不覆盖后续记录。运行时以 MySQL 为准。
+
+## 注册与登录
+
+使用原浏览器和原地址进入网站，选择「立即注册」。用户名支持 3 至 24 位汉字、字母、数字或下划线，密码为 8 至 128 位。新账号默认使用用户名的前 16 个字符作为昵称，在「我的」可修改公开昵称。
+
+旧版用户可在注册时勾选「将此浏览器的旧数据绑定到新账号」。该操作仅限本浏览器原有身份对应的 MySQL 记录，每个旧身份只能绑定一次。请在绑定前保留站点数据，注意 localhost 与 127.0.0.1 的站点数据不同。未勾选将创建独立账号，不会自动合并已有账号。
+
+登录状态最长保留 7 天。「我的」中可修改密码或退出登录。修改密码后其他会话失效。此版本仅供本机使用，尚未提供忘记密码找回功能。账号登录与独立审核工具互相分离。
+
+## 更新菜谱
+
+使用 .venv/Scripts/python.exe backend/collect_recipes.py 增量导入豆果食材和来源。使用 .venv/Scripts/python.exe backend/collect_photos.py 更新缩略图链接。新菜谱没有核定配方时只供浏览。刷新网页读取数据库中的新数据。
+
+## 菜谱发布与审核
+
+在「我的菜谱」中新建菜谱，或点开已有菜谱，选择「编辑菜谱 / 发布设置」。已有菜谱和新建菜谱默认私密。「公开到菜品」通过审核后可在「菜品 → 饭友菜谱」找到，其他用户可以收藏。「公开并分享到饭友圈」还会生成一篇支持点赞、回复的帖子。
+
+管理员在项目目录双击「菜谱审核.cmd」，保持窗口打开，浏览器会进入本机审核页。审核通过后作者重新进入「我的菜谱」即可查看发布时间。退回后显示原因，编辑保存即可重新提交。关闭审核工具窗口结束本次审核服务。该工具仅依赖本机项目目录的访问权限，请勿向他人提供项目目录或审核链接。
+
+公开内容修改后重新审核。撤回、删除菜谱或取消分享会删除关联帖子及其回复。普通论坛帖子独立管理。MySQL 的 publications 表保存投稿快照和审核状态，个人原稿仍存放于 member_data。用户身份由后端登录会话确定。
+
+
+
+## 测试与使用
+
+多日计划可预览 2 至 7 天的餐单并写入食记，已有餐次不覆盖。随机外卖只提供点餐建议，不会向商家提交订单。收藏榜按用户收藏统计，显示当前账号的收藏状态。个人菜谱需要先送审才能公开。忌口筛选依赖录入的配料和别名，请自行确认实际食材。
+
+测试前使用单独的测试数据库，先安装 backend/requirements.txt。用项目 Python 运行 tests/integration.py 可验证账号、权限、收藏、审核及帖子。运行 tests/smoke.py 还需要 Node.js、Playwright 和 Chrome，例如 npm install --no-save playwright。浏览器测试需使用本地模式并空出 18000 端口。测试会创建临时数据并在结束时清理。不要在生产环境运行测试。
